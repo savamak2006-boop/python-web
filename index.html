@@ -16,7 +16,7 @@
       <nav aria-label="Главная навигация">
         <div class="flex items-center justify-between h-16">
           <!-- Логотип -->
-          <a href="index.html" class="flex items-center gap-2 font-bold text-lg text-blue-700">
+          <a href="./index.html" class="flex items-center gap-2 font-bold text-lg text-blue-700">
             <img
               src="./images/logo.webp"
               srcset="./images/logo.webp 1x, ./images/logo.webp 2x"
@@ -31,28 +31,28 @@
 
           <!-- Меню (десктоп) -->
           <ul class="hidden md:flex items-center gap-6 text-sm font-medium">
-            <li><a href="index.html" class="text-blue-700 hover:text-blue-900 transition">Главная</a></li>
+            <li><a href="./index.html" class="text-blue-700 hover:text-blue-900 transition">Главная</a></li>
             <li class="relative group">
               <button type="button" class="hover:text-blue-700 transition flex items-center gap-1">
                 Фреймворки
                 <span class="text-xs">▾</span>
               </button>
               <ul class="absolute left-0 top-full mt-2 bg-white shadow-lg rounded-lg py-2 w-40 opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition">
-                <li><a href="django.html" class="block px-4 py-2 hover:bg-gray-100">Django</a></li>
-                <li><a href="flask.html" class="block px-4 py-2 hover:bg-gray-100">Flask</a></li>
-                <li><a href="fastapi.html" class="block px-4 py-2 hover:bg-gray-100">FastAPI</a></li>
+                <li><a href="./django.html" class="block px-4 py-2 hover:bg-gray-100">Django</a></li>
+                <li><a href="./flask.html" class="block px-4 py-2 hover:bg-gray-100">Flask</a></li>
+                <li><a href="./fastapi.html" class="block px-4 py-2 hover:bg-gray-100">FastAPI</a></li>
               </ul>
             </li>
-            <li><a href="comparison.html" class="hover:text-blue-700 transition">Сравнение</a></li>
-            <li><a href="videos.html" class="hover:text-blue-700 transition">Видео</a></li>
-            <li><a href="about.html" class="hover:text-blue-700 transition">О сайте</a></li>
+            <li><a href="./comparison.html" class="hover:text-blue-700 transition">Сравнение</a></li>
+            <li><a href="./videos.html" class="hover:text-blue-700 transition">Видео</a></li>
+            <li><a href="./about.html" class="hover:text-blue-700 transition">О сайте</a></li>
           </ul>
 
           <!-- Бургер (мобильные) -->
           <button
             id="burger"
             type="button"
-            class="md:hidden p-2 text-gray-700"
+            class="md:hidden p-2 text-gray-700 rounded-lg hover:bg-gray-100"
             aria-label="Открыть меню"
             aria-expanded="false"
             aria-controls="mobile-menu">
@@ -63,14 +63,14 @@
         </div>
 
         <!-- Меню (мобильное) -->
-        <ul id="mobile-menu" class="hidden md:hidden pb-4 space-y-2 text-sm font-medium">
-          <li><a href="index.html" class="block py-2 text-blue-700">Главная</a></li>
-          <li><a href="django.html" class="block py-2 hover:text-blue-700">Django</a></li>
-          <li><a href="flask.html" class="block py-2 hover:text-blue-700">Flask</a></li>
-          <li><a href="fastapi.html" class="block py-2 hover:text-blue-700">FastAPI</a></li>
-          <li><a href="comparison.html" class="block py-2 hover:text-blue-700">Сравнение</a></li>
-          <li><a href="videos.html" class="block py-2 hover:text-blue-700">Видео</a></li>
-          <li><a href="about.html" class="block py-2 hover:text-blue-700">О сайте</a></li>
+        <ul id="mobile-menu" class="hidden md:hidden pb-4 space-y-2 text-sm font-medium border-t border-gray-100 pt-3">
+          <li><a href="./index.html" class="block py-2 text-blue-700">Главная</a></li>
+          <li><a href="./django.html" class="block py-2 hover:text-blue-700">Django</a></li>
+          <li><a href="./flask.html" class="block py-2 hover:text-blue-700">Flask</a></li>
+          <li><a href="./fastapi.html" class="block py-2 hover:text-blue-700">FastAPI</a></li>
+          <li><a href="./comparison.html" class="block py-2 hover:text-blue-700">Сравнение</a></li>
+          <li><a href="./videos.html" class="block py-2 hover:text-blue-700">Видео</a></li>
+          <li><a href="./about.html" class="block py-2 hover:text-blue-700">О сайте</a></li>
         </ul>
       </nav>
     </div>
@@ -148,7 +148,7 @@
                     админкой, аутентификацией и шаблонизатором. Идеален для крупных
                     проектов: интернет-магазинов, CMS, новостных порталов.
                   </p>
-                  <a href="django.html" class="text-blue-600 hover:text-blue-800 text-sm font-medium">
+                  <a href="./django.html" class="text-blue-600 hover:text-blue-800 text-sm font-medium">
                     Подробнее →
                   </a>
                 </div>
@@ -173,7 +173,7 @@
                     необходимое, а остальное - на ваш выбор. Отлично подходит для
                     небольших сайтов, прототипов и учебных проектов.
                   </p>
-                  <a href="flask.html" class="text-blue-600 hover:text-blue-800 text-sm font-medium">
+                  <a href="./flask.html" class="text-blue-600 hover:text-blue-800 text-sm font-medium">
                     Подробнее →
                   </a>
                 </div>
@@ -198,7 +198,7 @@
                     с автоматической документацией и поддержкой типизации Python.
                     Лучший выбор для микросервисов и высоких нагрузок.
                   </p>
-                  <a href="fastapi.html" class="text-blue-600 hover:text-blue-800 text-sm font-medium">
+                  <a href="./fastapi.html" class="text-blue-600 hover:text-blue-800 text-sm font-medium">
                     Подробнее →
                   </a>
                 </div>
@@ -274,11 +274,11 @@
         <div class="bg-white rounded-xl shadow-sm p-5">
           <h3 class="font-bold mb-3 text-gray-900">Разделы сайта</h3>
           <ul class="space-y-2 text-sm">
-            <li><a href="django.html" class="text-blue-600 hover:text-blue-800">Django</a></li>
-            <li><a href="flask.html" class="text-blue-600 hover:text-blue-800">Flask</a></li>
-            <li><a href="fastapi.html" class="text-blue-600 hover:text-blue-800">FastAPI</a></li>
-            <li><a href="comparison.html" class="text-blue-600 hover:text-blue-800">Сравнение</a></li>
-            <li><a href="videos.html" class="text-blue-600 hover:text-blue-800">Видео-уроки</a></li>
+            <li><a href="./django.html" class="text-blue-600 hover:text-blue-800">Django</a></li>
+            <li><a href="./flask.html" class="text-blue-600 hover:text-blue-800">Flask</a></li>
+            <li><a href="./fastapi.html" class="text-blue-600 hover:text-blue-800">FastAPI</a></li>
+            <li><a href="./comparison.html" class="text-blue-600 hover:text-blue-800">Сравнение</a></li>
+            <li><a href="./videos.html" class="text-blue-600 hover:text-blue-800">Видео-уроки</a></li>
           </ul>
         </div>
 
